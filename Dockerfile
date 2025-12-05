@@ -1,4 +1,4 @@
-FROM us-docker.pkg.dev/pantheon-artifacts/internal/alpine:3.14
+FROM us-docker.pkg.dev/pantheon-artifacts/internal/alpine:3.22
 
 ENV PYTHONUNBUFFERED=1
 RUN apk add --update --no-cache python3 && ln -sf python3 /usr/bin/python
